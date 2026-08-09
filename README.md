@@ -4,7 +4,7 @@ Frontend Developer | React | Next | Tailwind CSS | JavaScript
 
 ---
 
-## 🔭 About Me
+##  About Me
 - I build **scalable, responsive frontend applications** with a focus on performance and maintainability.
 - My core stack is **React, TypeScript, and Tailwind CSS**, with attention to clean architecture and reusable UI systems.
 - I work closely with modern frontend patterns and evaluate new tools based on practicality and long-term value.
@@ -12,7 +12,7 @@ Frontend Developer | React | Next | Tailwind CSS | JavaScript
 ---
 
 
-## 💻 Skills
+## Skills
 
 ### **Languages**
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
