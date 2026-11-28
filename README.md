@@ -1,4 +1,4 @@
-# Hi, I'm Anny 👋
+# Hiiiii, I'm Aniema 👋
 
 Frontend Developer | React | Next | Tailwind CSS | JavaScript
 
