@@ -5,10 +5,12 @@ Frontend Developer | React | Next | Tailwind CSS | JavaScript
 ---
 
 ##  About Me
-- I build **scalable, responsive frontend applications** with a focus on performance and maintainability.
-- My core stack is **React, TypeScript, and Tailwind CSS**, with attention to clean architecture and reusable UI systems.
-- I work closely with modern frontend patterns and evaluate new tools based on practicality and long-term value.
-- I care about writing predictable, maintainable code and delivering solid user experiences.
+
+
+- I build **scalable, high-performance frontend applications** with a strong focus on user experience, accessibility, responsiveness, and maintainability.
+- I care deeply about the people behind the screen. I approach frontend development with a UX-first mindset, translating user needs and design intentions into intuitive, accessible, and seamless digital experiences.
+- I design and structure frontend architectures with **scalability, reusability, and long-term maintainability** in mind, building component systems and predictable application state that support evolving product requirements.
+- I value thoughtful engineering decisions, clean code, and modern development practices, choosing tools and patterns based on their practical impact on performance, developer experience, and product quality.
 ---
 
 
